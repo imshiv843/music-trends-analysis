@@ -18,6 +18,9 @@ a more interesting, more defensible story along the way.
   accuracy (4x better than the 10% random baseline for 11 classes), and its
   mistakes cluster almost entirely between *adjacent* decades — evidence
   that musical style evolves as a continuum, not in sharp jumps.
+- **The 2010s had the most consistent musical mood; the 1950s the most
+  varied** — plausibly reflecting streaming-era production convergence vs.
+  early rock-and-roll colliding with still-dominant traditional pop styles.
 
 Full writeup: [`insights_memo.md`](./insights_memo.md)
 

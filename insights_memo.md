@@ -51,6 +51,15 @@ importantly, its errors cluster almost entirely between *adjacent* decades
 evidence the model learned a real, gradual signal — not noise — and that
 musical style evolves as a continuum rather than in sharp jumps.
 
+**5. The 2010s had the most consistent musical mood; the 1950s had the most
+varied.**
+Measuring valence variance by decade (excluding the partial 2020 bucket to
+avoid sample-size bias), the 2010s shows the lowest spread — plausibly
+reflecting streaming-era production converging toward similar loudness and
+mood targets. The 1950s shows the highest spread, consistent with early
+rock and roll emerging alongside still-dominant big-band and traditional
+pop styles — genuinely disparate sounds coexisting in the same decade.
+
 ## Recommendation
 
 If this analysis were feeding a product decision (e.g., a retro-playlist
